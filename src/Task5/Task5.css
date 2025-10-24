@@ -1,0 +1,20 @@
+.element{
+    width: 300px;
+    height: 400px;
+    box-shadow: 2px 2px 5px grey;
+}
+.Apps{
+    margin: 30px, 0 30px 0;
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+.hor{
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    justify-content: space-evenly;
+}
